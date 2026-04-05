@@ -31,14 +31,7 @@ Top Layer: Yield farming. The project can provide liquidity for its own property
 
 Tenant Incentivization: A Las Vegas-specific play—tenants (retail or tech-hubs) could receive "governance" or "rebate" tokens for on-time rent payments, which they can then stake, creating a circular economy within the development.
 
-Strategic Comparison: BTC vs. SOL Approach
-Feature	Bitcoin Model (Legacy Crypto)	Solana Model (Next-Gen RWA)
-Asset Role	Passive Collateral / Digital Gold	Active Collateral / Yield Engine
-Speed	10-60 minute settlement	400ms (Instant) settlement
-Compliance	Off-chain legal wrappers	On-chain Transfer Hooks (Automatic)
-Investor Base	Whale-heavy, SoV focused	Broad retail + Institutional DeFi
-Las Vegas Fit	"Store of Value" for volatility	"High-Velocity" for tourism/tech
-Managing the Risks (Solana-Specific)
+
 Network Resilience: While Solana has drastically improved its uptime by 2026, the project should utilize Priority Fees and Stake-Weighted Quality of Service (SWQoS) to ensure transactions land during high-traffic Las Vegas events (e.g., Formula 1 or Super Bowls).
 
 Smart Contract Risk: Security is paramount. Using Squads (Multi-sig) for treasury management and ensuring all RWA minting programs are audited by top-tier firms like QuillAudits or Neodyme.
